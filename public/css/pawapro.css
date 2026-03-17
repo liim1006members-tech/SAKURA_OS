@@ -1,0 +1,61 @@
+/* ── パワプロ風ステータス ── */
+.pp-layout{display:flex;gap:20px;align-items:flex-start;}
+.pp-left{width:320px;flex-shrink:0;}
+.pp-right{flex:1;display:flex;flex-direction:column;gap:14px;}
+.chara-card{background:linear-gradient(135deg,#1A2A50,#0D1A35);border-radius:16px;border:2px solid rgba(255,255,255,0.1);overflow:hidden;}
+.chara-header{background:linear-gradient(135deg,var(--p2),#E69500);padding:14px 18px;display:flex;align-items:center;gap:12px;position:relative;}
+.chara-header::after{content:'';position:absolute;right:-20px;top:-20px;width:80px;height:80px;background:rgba(255,255,255,0.08);border-radius:50%;}
+.chara-face{width:64px;height:64px;border-radius:50%;background:#1A2740;border:3px solid #fff;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 4px 16px rgba(0,0,0,0.3);position:relative;z-index:1;}
+.chara-name-area{position:relative;z-index:1;}
+.chara-name{font-size:20px;font-weight:900;color:#fff;text-shadow:1px 1px 3px rgba(0,0,0,0.3);}
+.chara-role{display:inline-block;background:rgba(0,0,0,0.25);padding:2px 10px;border-radius:12px;font-size:11px;font-weight:700;color:#fff;margin-top:3px;}
+.chara-body{padding:16px;}
+.level-row{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
+.level-badge{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#FFA500);display:flex;align-items:center;justify-content:center;flex-direction:column;box-shadow:0 0 16px rgba(255,215,0,0.3);}
+.level-badge .lv{font-size:8px;font-weight:700;color:rgba(0,0,0,0.5);line-height:1;}
+.level-badge .num{font-size:20px;font-weight:900;color:#1A2740;line-height:1;}
+.exp-area{flex:1;}
+.exp-label{font-size:10px;color:rgba(255,255,255,0.5);margin-bottom:3px;display:flex;justify-content:space-between;}
+.exp-bar{height:10px;background:rgba(255,255,255,0.08);border-radius:5px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);}
+.exp-fill{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--gold),#FFA500);position:relative;}
+.exp-fill::after{content:'';position:absolute;top:2px;left:3px;right:3px;height:3px;background:rgba(255,255,255,0.3);border-radius:2px;}
+.pp-param-section{margin-top:6px;}
+.pp-param-title{font-size:12px;font-weight:900;color:rgba(255,255,255,0.6);letter-spacing:2px;margin-bottom:10px;display:flex;align-items:center;gap:6px;}
+.pp-param{display:flex;align-items:center;gap:6px;margin-bottom:7px;height:26px;}
+.pp-label{width:56px;font-size:11px;font-weight:700;color:rgba(255,255,255,0.6);}
+.pp-bar-bg{flex:1;height:18px;background:rgba(255,255,255,0.06);border-radius:4px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,0.08);}
+.pp-bar-fill{height:100%;border-radius:3px;position:relative;width:0;transition:width 1.2s cubic-bezier(0.4,0,0.2,1);}
+.pp-bar-fill::after{content:'';position:absolute;top:2px;left:3px;right:3px;height:4px;background:rgba(255,255,255,0.2);border-radius:2px;}
+.pp-val{width:36px;font-size:16px;font-weight:900;text-align:right;text-shadow:1px 1px 2px rgba(0,0,0,0.5);}
+.pp-rank{width:26px;height:20px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:900;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,0.3);}
+.rank-s{background:linear-gradient(135deg,#FFD700,#FFA500);}
+.rank-a{background:linear-gradient(135deg,var(--p1),#E05070);}
+.rank-b{background:linear-gradient(135deg,#2563EB,#3B82F6);}
+.rank-c{background:linear-gradient(135deg,var(--p3),#12C294);}
+.rank-d{background:linear-gradient(135deg,var(--p2),#E69500);}
+.rank-e{background:linear-gradient(135deg,#78788C,#9898A8);}
+.ability-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;}
+.ability-card{background:rgba(255,255,255,0.04);border:1.5px solid rgba(255,255,255,0.08);border-radius:8px;padding:8px 10px;cursor:pointer;transition:0.3s;position:relative;overflow:hidden;}
+.ability-card:hover{background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.2);transform:translateY(-2px);}
+.ability-card.gold{border-color:rgba(255,215,0,0.4);background:rgba(255,215,0,0.06);}
+.ability-card.gold::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,215,0,0.05),transparent);pointer-events:none;}
+.ability-icon{font-size:18px;margin-bottom:2px;}
+.ability-name{font-size:11px;font-weight:900;color:#fff;}
+.ability-desc{font-size:9px;color:rgba(255,255,255,0.45);margin-top:1px;line-height:1.4;}
+.ability-rarity{position:absolute;top:5px;right:6px;font-size:8px;font-weight:700;padding:1px 5px;border-radius:6px;}
+.pp-radar-card{background:linear-gradient(135deg,#1A2A50,#0D1A35);border-radius:14px;border:2px solid rgba(255,255,255,0.08);padding:16px;}
+.pp-radar-title{font-size:13px;font-weight:900;color:#fff;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.pp-radar-wrap{display:flex;align-items:center;justify-content:center;}
+.pp-radar-wrap svg{filter:drop-shadow(0 0 8px rgba(196,122,0,0.2));}
+.pp-titles-card{background:linear-gradient(135deg,#1A2A50,#0D1A35);border-radius:14px;border:2px solid rgba(255,255,255,0.08);padding:16px;}
+.pp-title-row{display:flex;align-items:center;gap:8px;padding:8px 10px;background:rgba(255,255,255,0.03);border-radius:8px;margin-bottom:5px;border:1px solid rgba(255,255,255,0.06);transition:0.3s;cursor:pointer;}
+.pp-title-row:hover{background:rgba(255,255,255,0.07);transform:translateX(4px);}
+.pp-title-row .t-icon{font-size:22px;}
+.pp-title-row .t-info{flex:1;}
+.pp-title-row .t-name{font-size:12px;font-weight:900;color:#fff;}
+.pp-title-row .t-desc{font-size:10px;color:rgba(255,255,255,0.4);margin-top:1px;}
+.pp-title-row .t-rarity{font-size:9px;font-weight:900;padding:2px 7px;border-radius:8px;}
+.pp-shishi-area{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:14px 16px;}
+.pp-shishi-area .shishi-face{font-size:44px;animation:float 3s ease infinite;}
+.pp-shishi-area .shishi-bubble{flex:1;background:rgba(255,255,255,0.06);border-radius:10px;padding:10px 14px;font-size:12px;color:rgba(255,255,255,0.75);line-height:1.7;position:relative;}
+.pp-shishi-area .shishi-bubble::before{content:'';position:absolute;left:-7px;top:14px;border:7px solid transparent;border-right-color:rgba(255,255,255,0.06);}

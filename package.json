@@ -1,0 +1,16 @@
+{
+  "name": "sakura-os",
+  "version": "4.0.0",
+  "description": "SAKURA OS - さくら株式会社専用統合業務管理システム",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "start": "npx serve public"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "devDependencies": {
+    "vercel": "^50.32.5"
+  }
+}
